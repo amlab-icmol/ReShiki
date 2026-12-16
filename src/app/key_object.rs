@@ -381,6 +381,7 @@ mod tests {
             text: "label".into(),
             format: Default::default(),
             angle: 0.,
+            background: None,
         };
         app.tab.doc.annotations.push(text.clone());
         let mut graphic = Graphic::dragged(

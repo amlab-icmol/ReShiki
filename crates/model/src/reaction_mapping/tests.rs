@@ -269,6 +269,7 @@ fn three_crammed_participants(role: Role) -> (Document, [u64; 3], [u64; 2]) {
             position: Point::default(),
             text: "+".into(),
             format: Default::default(),
+            background: None,
         };
         let origin = glyph_box(&annotation).0;
         annotation.position = Point::new(centre.x - origin.x, centre.y - origin.y);

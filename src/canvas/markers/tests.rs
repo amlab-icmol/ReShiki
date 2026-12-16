@@ -588,6 +588,7 @@ fn a_standalone_text_key_anchors_the_badge_on_its_caption_extents() {
         text: "align here".into(),
         format: Default::default(),
         angle: 0.,
+        background: None,
     });
     let text = doc.annotations[0].id;
     let ids = doc.all_ids();
