@@ -44,6 +44,7 @@ mod browser_fonts_tests;
 mod canvas_edit;
 mod cleanup;
 mod clipboard;
+mod color_pick;
 mod color_popover;
 mod command_palette;
 mod context_menu;
@@ -355,6 +356,7 @@ pub enum Message {
     TextSpacing(f32),
     TextWidth(String),
     ApplyTextWidth,
+    TextBackground(typography::background::Action),
     Import,
     Example(&'static str),
     Cleanup(cleanup::Action),

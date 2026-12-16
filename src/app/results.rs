@@ -1300,6 +1300,7 @@ fn completion(message: &Message) -> Option<Completion> {
         | Message::TextSpacing(..)
         | Message::TextWidth(..)
         | Message::ApplyTextWidth
+        | Message::TextBackground(..)
         | Message::Import
         | Message::Example(..)
         | Message::Cleanup(..)
